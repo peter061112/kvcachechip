@@ -1,0 +1,29 @@
+name: KVC-1000 Verification & Synthesis Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-all:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install EDA toolchain (Verilator, Yosys, Icarus Verilog) & Python deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            verilator yosys iverilog python3-numpy python3-pytest
+
+      - name: Run full 5-gate acceptance verification suite
+        run: ./scripts/verify_all.sh
+
+      - name: Upload verification & synthesis JSON reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: kvc1000-verification-reports
+          path: reports/*.json

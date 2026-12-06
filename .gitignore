@@ -1,0 +1,12 @@
+# Build outputs, compiled Verilator binaries, waveforms, and caches (never commit binaries per repo large_file_policy)
+build/
+obj_dir/
+*.vcd
+*.fst
+*.o
+*.a
+*.so
+__pycache__/
+.pytest_cache/
+*.pyc
+verif/vectors/

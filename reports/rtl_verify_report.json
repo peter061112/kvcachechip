@@ -1,0 +1,25 @@
+{
+  "tool": "Verilator 5.020",
+  "top_module": "kv_chip_top",
+  "lint_warnings": 0,
+  "all_passed": true,
+  "total_cycles": 11151,
+  "final_run_telemetry": {
+    "perf_cmds": 215,
+    "perf_prefix_hits": 115,
+    "perf_prefix_misses": 0,
+    "perf_ucie_retries": 9,
+    "perf_ecc_ce": 4,
+    "perf_bytes_xfer": 2836
+  },
+  "suites": [
+    {"name": "csr_ident_and_fence", "passed": true, "detail": "CHIP_ID=0x4B561000, VERSION=0x00010200, UCIE_LINK_UP=1, FENCE=OK, INVALID_OP=0x02"},
+    {"name": "quant_golden_bit_exact_64vec", "passed": true, "detail": "64/64 beats bit-exact across BYPASS/FP8/INT8/INT4+Outlier/Zero-RLE"},
+    {"name": "multi_attention_modes_and_swa", "passed": true, "detail": "MLA k_R FP8 bypass + SWA-Sink evict (2 reclaimed, sinks+hybrid preserved) + ST_TIER_FULL verified"},
+    {"name": "l2_ndp_topk_and_mla_repack", "passed": true, "detail": "Top-K sparse scorer (12 cands->top4 w/ tie-break) & MLA 12-beat SoA repack 100% bit-exact"},
+    {"name": "tiered_migration_ddr_rdma_nvmeof", "passed": true, "detail": "Zero-host migrate DDR5->RDMA->NVMe-oF + readback 100% bit-exact"},
+    {"name": "ucie_crc_fault_replay_recovery", "passed": true, "detail": "Injected wire bit-flip detected by CRC-32, replayed intact (retries +1, 0 data corruption)"},
+    {"name": "ddr5_secded_ecc_ce_and_ue", "passed": true, "detail": "1-bit CE transparently corrected (+1, bit-exact); 2-bit UE quarantined with ST_ECC_UE + IRQ"},
+    {"name": "random_stress_backpressure_100tx", "passed": true, "detail": "100/100 randomized multi-tier/quant/fault-injected txns passed with 35% stalls & 0 deadlocks"}
+  ]
+}

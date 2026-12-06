@@ -1,0 +1,21 @@
+{
+  "backends_verified": [
+    "SimBackend",
+    "VerilatorBackend (live kv_chip_top RTL)"
+  ],
+  "bit_exact_sim_vs_rtl_parity": true,
+  "int4_outlier_roundtrip_cossim": 0.999791,
+  "rtl_cosim_telemetry": {
+    "chip_id": 1263931392,
+    "version": 66048,
+    "cmds": 3,
+    "prefix_hits": 2,
+    "prefix_misses": 0,
+    "ucie_retries": 0,
+    "ecc_ce": 0,
+    "ecc_ue": 0,
+    "bytes_xfer": 152,
+    "cycles": 201
+  },
+  "all_passed": true
+}

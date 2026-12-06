@@ -1,0 +1,116 @@
+{
+  "tool": "Yosys 0.33 + ABC (cmos2)",
+  "all_passed": true,
+  "n4_density_assumption_ge_per_mm2": 220000.0,
+  "modules": [
+    {
+      "module": "kv_ecc_secded",
+      "description": "Hamming (72,64) SECDED ECC codec (per DDR5 channel)",
+      "passed": true,
+      "techmap": "yosys_abc_cmos2",
+      "total_cells": 2527,
+      "flip_flops": 0,
+      "comb_cells": 2527,
+      "wires": 3286,
+      "wire_bits": 3629,
+      "est_nand2_ge": 3159,
+      "est_n4_logic_area_mm2": 0.01436
+    },
+    {
+      "module": "kv_quant_engine",
+      "description": "Online 8-lane FP8/INT8/INT4+Outlier+Zero-RLE pipeline (1 of 16 pipes)",
+      "passed": true,
+      "techmap": "yosys_abc_cmos2",
+      "total_cells": 50054,
+      "flip_flops": 262,
+      "comb_cells": 49792,
+      "wires": 83925,
+      "wire_bits": 90310,
+      "est_nand2_ge": 63681,
+      "est_n4_logic_area_mm2": 0.28946
+    },
+    {
+      "module": "kv_ucie_bridge",
+      "description": "UCIe 2.0 D2D Adapter (CRC-32 + Credit + 8-entry Replay Buffer)",
+      "passed": true,
+      "techmap": "yosys_abc_cmos2",
+      "total_cells": 14609,
+      "flip_flops": 1371,
+      "comb_cells": 13238,
+      "wires": 19641,
+      "wire_bits": 21723,
+      "est_nand2_ge": 24088,
+      "est_n4_logic_area_mm2": 0.10949
+    },
+    {
+      "module": "kv_ndp_engine",
+      "description": "L2 Near-Data Top-K Sparse Scorer & MLA SoA Repack (1 slice)",
+      "passed": true,
+      "techmap": "yosys_abc_cmos2",
+      "total_cells": 59333,
+      "flip_flops": 4725,
+      "comb_cells": 54608,
+      "wires": 89184,
+      "wire_bits": 94603,
+      "est_nand2_ge": 94248,
+      "est_n4_logic_area_mm2": 0.4284
+    },
+    {
+      "module": "kv_csr_cmdq",
+      "description": "MMIO CSR Bank + 16-entry SQ/CQ RingBuffers + Perf/IRQ",
+      "passed": true,
+      "techmap": "yosys_abc_cmos2",
+      "total_cells": 12398,
+      "flip_flops": 3550,
+      "comb_cells": 8848,
+      "wires": 19862,
+      "wire_bits": 24221,
+      "est_nand2_ge": 30585,
+      "est_n4_logic_area_mm2": 0.13902
+    },
+    {
+      "module": "kv_radix_mmu",
+      "description": "4-Way Set-Assoc Multi-Attn Radix Prefix MMU (64-entry RTL slice)",
+      "passed": true,
+      "techmap": "yosys_abc_cmos2",
+      "total_cells": 27775,
+      "flip_flops": 5098,
+      "comb_cells": 22677,
+      "wires": 46484,
+      "wire_bits": 51236,
+      "est_nand2_ge": 56385,
+      "est_n4_logic_area_mm2": 0.2563
+    },
+    {
+      "module": "kv_tiered_dma",
+      "description": "Tiered Offload Scheduler & Multi-Tier DMA FSM + SECDED",
+      "passed": true,
+      "techmap": "yosys_generic_rtlil",
+      "total_cells": 54473,
+      "flip_flops": 16878,
+      "comb_cells": 37595,
+      "wires": 2744,
+      "wire_bits": 59459,
+      "est_nand2_ge": 224412,
+      "est_n4_logic_area_mm2": 1.02005
+    },
+    {
+      "module": "kv_chip_top",
+      "description": "Full Dual-Chiplet Digital Top (Main Die + 2x UCIe Bridge + IO Boundary)",
+      "passed": true,
+      "techmap": "yosys_generic_rtlil",
+      "total_cells": 175840,
+      "flip_flops": 33515,
+      "comb_cells": 142325,
+      "wires": 21005,
+      "wire_bits": 229219,
+      "est_nand2_ge": 682470,
+      "est_n4_logic_area_mm2": 3.10214
+    }
+  ],
+  "full_chip_scaling_sanity": {
+    "qce_16pipes_logic_plus_routing_mm2": 6.48,
+    "arch_budget_qce_mm2": 16.0,
+    "note": "Real Yosys ABC gate-level synthesis confirms 16 parallel QCE pipelines fit comfortably inside the 16 mm2 N4 QCE area budget (leaving ample margin for SRAM FIFOs, FP16 adapters, and clock/routing)."
+  }
+}
