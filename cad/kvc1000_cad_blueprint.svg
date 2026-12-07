@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#142238" stroke-width="0.8"/></pattern></defs>
+<rect width="1600" height="1000" fill="#08111f"/>
+<rect x="20" y="20" width="1560" height="960" fill="url(#grid)" stroke="#2c5a8a" stroke-width="2"/>
+<text x="44" y="58" fill="#67e8f9" font-family="monospace" font-size="22" font-weight="700">KVC-1000 DUAL-CHIPLET SILICON PACKAGE &amp; FLOORPLAN CAD BLUEPRINT (UNIT: mm)</text>
+<text x="44" y="82" fill="#94a3b8" font-family="monospace" font-size="13">DWG NO: KVC1000-PKG-REV1.2  |  MAIN DIE: TSMC N4 (14.5 x 15.0 mm, 218 mm²)  |  IO CHIPLET: TSMC N6 (8.0 x 11.0 mm, 88 mm²)  |  2.5D Si-BRIDGE UCIe 2.0</text>
+<rect x="109.0" y="114.0" width="702.0" height="702.0" rx="8" fill="#0d1e2e" stroke="#38bdf8" stroke-width="2.2"/>
+<rect x="152.7" y="157.7" width="614.6" height="614.6" rx="4" fill="#0a1624" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6,4"/>
+<rect x="204.2" y="235.7" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="204.2" y="680.3" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="269.7" y="235.7" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="269.7" y="680.3" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="335.2" y="235.7" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="335.2" y="680.3" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="400.7" y="235.7" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="400.7" y="680.3" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="466.2" y="235.7" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="466.2" y="680.3" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="531.8" y="235.7" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="531.8" y="680.3" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="597.3" y="235.7" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="597.3" y="680.3" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="662.8" y="235.7" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="662.8" y="680.3" width="28.1" height="14.0" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="188.6" y="568.0" width="14.0" height="28.1" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="700.2" y="568.0" width="14.0" height="28.1" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="188.6" y="496.2" width="14.0" height="28.1" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="700.2" y="496.2" width="14.0" height="28.1" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="188.6" y="424.4" width="14.0" height="28.1" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="700.2" y="424.4" width="14.0" height="28.1" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="188.6" y="352.7" width="14.0" height="28.1" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="700.2" y="352.7" width="14.0" height="28.1" fill="#b48a4e" stroke="#fde68a" stroke-width="0.9"/>
+<rect x="467.8" y="382.3" width="49.9" height="165.4" fill="#0f3c4c" stroke="#22d3ee" stroke-width="1.8" stroke-dasharray="5,3"/>
+<rect x="260.3" y="348.0" width="226.2" height="234.0" fill="#0f1d33" stroke="#38bdf8" stroke-width="2.4"/>
+<rect x="499.0" y="379.2" width="124.8" height="171.6" fill="#191633" stroke="#c084fc" stroke-width="2.4"/>
+<rect x="264.2" y="351.9" width="181.0" height="32.8" rx="3" fill="rgba(24,96,156,0.62)" stroke="rgb(109,181,241)" stroke-width="1.2"/>
+<text x="354.7" y="365.3" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">DDR5 Ch0-3</text>
+<text x="354.7" y="379.3" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(22 mm²)</text>
+<rect x="264.2" y="545.3" width="181.0" height="32.8" rx="3" fill="rgba(24,96,156,0.62)" stroke="rgb(109,181,241)" stroke-width="1.2"/>
+<text x="354.7" y="558.7" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">DDR5 Ch4-7</text>
+<text x="354.7" y="572.7" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(22 mm²)</text>
+<rect x="448.3" y="360.5" width="34.3" height="209.0" rx="3" fill="rgba(14,130,150,0.62)" stroke="rgb(99,215,235)" stroke-width="1.2"/>
+<text x="465.5" y="455.0" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">UCIe</text>
+<text x="465.5" y="469.0" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">2.0</text>
+<text x="465.5" y="483.0" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">22mm²</text>
+<rect x="264.2" y="387.8" width="79.6" height="60.8" rx="3" fill="rgba(22,128,98,0.62)" stroke="rgb(107,213,183)" stroke-width="1.2"/>
+<text x="304.0" y="415.2" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">64 MB SRAM</text>
+<text x="304.0" y="429.2" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(36 mm²)</text>
+<rect x="346.9" y="387.8" width="49.9" height="60.8" rx="3" fill="rgba(52,104,196,0.62)" stroke="rgb(137,189,255)" stroke-width="1.2"/>
+<text x="371.9" y="408.2" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">Radix</text>
+<text x="371.9" y="422.2" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">MMU</text>
+<text x="371.9" y="436.2" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(18mm²)</text>
+<rect x="399.9" y="387.8" width="45.2" height="60.8" rx="3" fill="rgba(124,68,196,0.62)" stroke="rgb(209,153,255)" stroke-width="1.2"/>
+<text x="422.6" y="408.2" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">L2 NDP</text>
+<text x="422.6" y="422.2" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">TopK</text>
+<text x="422.6" y="436.2" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(14mm²)</text>
+<rect x="264.2" y="451.7" width="68.6" height="47.6" rx="3" fill="rgba(20,144,132,0.62)" stroke="rgb(105,229,217)" stroke-width="1.2"/>
+<text x="298.5" y="465.5" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">Online QCE</text>
+<text x="298.5" y="479.5" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">512 GB/s</text>
+<text x="298.5" y="493.5" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(16 mm²)</text>
+<rect x="336.0" y="451.7" width="109.2" height="47.6" rx="3" fill="rgba(168,122,34,0.62)" stroke="rgb(253,207,119)" stroke-width="1.2"/>
+<text x="390.6" y="465.5" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">512b Mesh NoC</text>
+<text x="390.6" y="479.5" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">DMA + 4x RV64</text>
+<text x="390.6" y="493.5" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(34 mm²)</text>
+<rect x="264.2" y="502.4" width="106.1" height="39.8" rx="3" fill="rgba(176,58,92,0.62)" stroke="rgb(255,143,177)" stroke-width="1.2"/>
+<text x="317.3" y="519.3" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">800G RDMA NIC</text>
+<text x="317.3" y="533.3" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(22 mm²)</text>
+<rect x="373.4" y="502.4" width="71.8" height="39.8" rx="3" fill="rgba(186,98,42,0.62)" stroke="rgb(255,183,127)" stroke-width="1.2"/>
+<text x="409.3" y="519.3" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">NVMe-oF</text>
+<text x="409.3" y="533.3" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(12 mm²)</text>
+<rect x="502.9" y="384.7" width="33.5" height="160.7" rx="3" fill="rgba(14,130,150,0.62)" stroke="rgb(99,215,235)" stroke-width="1.2"/>
+<text x="519.7" y="455.0" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">UCIe</text>
+<text x="519.7" y="469.0" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">IO</text>
+<text x="519.7" y="483.0" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">20mm²</text>
+<rect x="539.6" y="384.7" width="80.3" height="69.4" rx="3" fill="rgba(38,118,198,0.62)" stroke="rgb(123,203,255)" stroke-width="1.2"/>
+<text x="579.7" y="409.4" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">PCIe Gen6 x16</text>
+<text x="579.7" y="423.4" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">+ CXL 3.1</text>
+<text x="579.7" y="437.4" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(28 mm²)</text>
+<rect x="539.6" y="457.2" width="80.3" height="58.5" rx="3" fill="rgba(172,66,138,0.62)" stroke="rgb(255,151,223)" stroke-width="1.2"/>
+<text x="579.7" y="476.4" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">2x400GbE</text>
+<text x="579.7" y="490.4" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">PAM4 SerDes</text>
+<text x="579.7" y="504.4" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(26 mm²)</text>
+<rect x="539.6" y="518.8" width="80.3" height="26.5" rx="3" fill="rgba(92,104,126,0.62)" stroke="rgb(177,189,211)" stroke-width="1.2"/>
+<text x="579.7" y="529.1" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">IO Ctrl / PLL</text>
+<text x="579.7" y="543.1" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="10.5" font-weight="600">(14 mm²)</text>
+<line x1="109.0" y1="96.0" x2="811.0" y2="96.0" stroke="#fbbf24" stroke-width="1.3"/><text x="460.0" y="90.0" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="12">45.00 mm FCBGA ORGANIC SUBSTRATE</text>
+<line x1="260.3" y1="600.0" x2="486.5" y2="600.0" stroke="#38bdf8" stroke-width="1.3"/><text x="373.4" y="616.0" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="11.5">MAIN DIE N4: 14.5 x 15.0 mm</text>
+<line x1="499.0" y1="568.8" x2="623.8" y2="568.8" stroke="#c084fc" stroke-width="1.3"/><text x="561.4" y="584.8" text-anchor="middle" fill="#e9d5ff" font-family="monospace" font-size="11.5">IO N6: 8.0 x 11.0 mm</text>
+<rect x="910" y="110" width="646" height="400" rx="6" fill="#0b1729" stroke="#2c5a8a" stroke-width="1.6"/>
+<text x="930" y="142" fill="#67e8f9" font-family="monospace" font-size="15" font-weight="700">SECTION A-A: 2.5D SILICON-BRIDGE STACKUP</text>
+<rect x="945" y="185" width="576" height="32" fill="#475569" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="1233" y="206" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="12">Nickel-Plated Copper Vapor-Chamber IHS (TDP 250W)</text>
+<rect x="1005" y="224" width="265" height="58" fill="#133457" stroke="#38bdf8" stroke-width="2"/>
+<text x="1137" y="250" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="12" font-weight="700">TSMC N4 MAIN DIE (0.78 mm)</text>
+<text x="1137" y="268" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="10.5">DDR5 · SRAM · Radix · L2 NDP · QCE · RDMA/NVMe-oF</text>
+<rect x="1296" y="224" width="168" height="58" fill="#2c1d4a" stroke="#c084fc" stroke-width="2"/>
+<text x="1380" y="250" text-anchor="middle" fill="#f3e8ff" font-family="monospace" font-size="12" font-weight="700">TSMC N6 IO DIE</text>
+<text x="1380" y="268" text-anchor="middle" fill="#d8b4fe" font-family="monospace" font-size="10.5">PCIe6/CXL · 800G SerDes</text>
+<rect x="1230" y="294" width="106" height="24" fill="#0e4a5e" stroke="#22d3ee" stroke-width="1.8"/>
+<text x="1283" y="310" text-anchor="middle" fill="#67e8f9" font-family="monospace" font-size="10.5">UCIe 2.0 Si-Bridge (45 µm)</text>
+<rect x="945" y="324" width="576" height="54" fill="#12302c" stroke="#34d399" stroke-width="1.8"/>
+<text x="1233" y="355" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="12">16-Layer High-Speed Organic ABF Substrate (45 x 45 x 1.40 mm)</text>
+<circle cx="966.0" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="997.4" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1028.8" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1060.2" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1091.6" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1123.0" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1154.4" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1185.8" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1217.2" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1248.6" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1280.0" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1311.4" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1342.8" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1374.2" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1405.6" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1437.0" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1468.4" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="1499.8" cy="392" r="9" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1233" y="425" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="11.5">SAC305 BGA Solder Ball Grid Array (C4 / 0.8 mm Ball Pitch)</text>
+<rect x="910" y="532" width="646" height="415" rx="6" fill="#0b1729" stroke="#2c5a8a" stroke-width="1.6"/>
+<text x="930" y="566" fill="#67e8f9" font-family="monospace" font-size="15" font-weight="700">KVC-1000 SILICON SPECIFICATION &amp; TITLE BLOCK</text>
+<line x1="926" y1="610" x2="1540" y2="610" stroke="#172842" stroke-width="1"/>
+<text x="930" y="602" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">Architecture</text>
+<text x="1088" y="602" fill="#e2e8f0" font-family="monospace" font-size="11.5">Dual-Chiplet KVCache Offload + L2 Near-Data Accelerator</text>
+<line x1="926" y1="640" x2="1540" y2="640" stroke="#172842" stroke-width="1"/>
+<text x="930" y="632" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">Main Die</text>
+<text x="1088" y="632" fill="#e2e8f0" font-family="monospace" font-size="11.5">TSMC N4 | 14.5 x 15.0 mm (218 mm²) | 132 W typ / 160 W max</text>
+<line x1="926" y1="670" x2="1540" y2="670" stroke="#172842" stroke-width="1"/>
+<text x="930" y="662" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">IO Chiplet</text>
+<text x="1088" y="662" fill="#e2e8f0" font-family="monospace" font-size="11.5">TSMC N6 | 8.0 x 11.0 mm (88 mm²) | 43 W typ / 55 W max</text>
+<line x1="926" y1="700" x2="1540" y2="700" stroke="#172842" stroke-width="1"/>
+<text x="930" y="692" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">D2D Interconnect</text>
+<text x="1088" y="692" fill="#e2e8f0" font-family="monospace" font-size="11.5">UCIe 2.0 (4x64L, 256 GB/s uni / 512 GB/s bi, CRC-32 Replay)</text>
+<line x1="926" y1="730" x2="1540" y2="730" stroke="#172842" stroke-width="1"/>
+<text x="930" y="722" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">Local Memory</text>
+<text x="1088" y="722" fill="#e2e8f0" font-family="monospace" font-size="11.5">8-ch DDR5-6400 + SECDED ECC | 512 GB–2 TB | 409.6 GB/s</text>
+<line x1="926" y1="760" x2="1540" y2="760" stroke="#172842" stroke-width="1"/>
+<text x="930" y="752" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">Host & Fabric I/O</text>
+<text x="1088" y="752" fill="#e2e8f0" font-family="monospace" font-size="11.5">PCIe Gen6 x16 + CXL 3.1 (128 GB/s) | 2x400GbE RDMA/NVMe-oF</text>
+<line x1="926" y1="790" x2="1540" y2="790" stroke="#172842" stroke-width="1"/>
+<text x="930" y="782" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">Quant / Compress</text>
+<text x="1088" y="782" fill="#e2e8f0" font-family="monospace" font-size="11.5">16x Online Pipes (512 GB/s) | FP8 / INT8 / INT4+Outlier / RLE</text>
+<line x1="926" y1="820" x2="1540" y2="820" stroke="#172842" stroke-width="1"/>
+<text x="930" y="812" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">Attention Support</text>
+<text x="1088" y="812" fill="#e2e8f0" font-family="monospace" font-size="11.5">GQA · MLA (c_KV+k_R) · SWA+Sink · Hybrid Lin · Sparse Top-K</text>
+<line x1="926" y1="850" x2="1540" y2="850" stroke="#172842" stroke-width="1"/>
+<text x="930" y="842" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">Card Thermal</text>
+<text x="1088" y="842" fill="#e2e8f0" font-family="monospace" font-size="11.5">205 W Typical Active / 250 W TDP (FHFL PCIe6 / OAM 2.0)</text>
+<line x1="926" y1="880" x2="1540" y2="880" stroke="#172842" stroke-width="1"/>
+<text x="930" y="872" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">RTL Verification</text>
+<text x="1088" y="872" fill="#e2e8f0" font-family="monospace" font-size="11.5">Verilator -Wall 0 warns · 8/8 Suites · Yosys 8/8 ABC Synth</text>
+<line x1="926" y1="910" x2="1540" y2="910" stroke="#172842" stroke-width="1"/>
+<text x="930" y="902" fill="#7dd3fc" font-family="monospace" font-size="12" font-weight="700">CAD Files</text>
+<text x="1088" y="902" fill="#e2e8f0" font-family="monospace" font-size="11.5">kvc1000_package_floorplan.dxf · kvc1000_dual_chiplet_3d.stl</text>
+</svg>

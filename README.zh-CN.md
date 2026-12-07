@@ -8,7 +8,26 @@
 > [多注意力内存布局与 L2 NDP](docs/03-multi-attention-memory-spec.md) ·
 > [在线量化压缩微架构](docs/04-quant-compression-microarch.md) ·
 > [ISA / CSR / 协议与 RAS](docs/05-isa-csr-protocol-ras.md) ·
+> [3D 封装 CAD (.stl)](cad/kvc1000_dual_chiplet_3d.stl) ·
+> [2D 工程 CAD (.dxf)](cad/kvc1000_package_floorplan.dxf) ·
 > [变更日志](CHANGELOG.md)
+
+---
+
+## 芯片渲染图与毫米级工程 CAD
+
+<p align="center">
+  <img src="docs/assets/kvc1000_chiplet_render.jpg" alt="KVC-1000 双 Chiplet 封装渲染图（TSMC N4 主 Die + TSMC N6 IO Chiplet + UCIe 2.0 2.5D 硅桥）" width="100%" />
+</p>
+
+| 数据中心 PCIe Gen6 加速卡剖视渲染（8× DDR5 + 双 400GbE OSFP） | 毫米级工程 CAD 蓝图与 2.5D 堆叠剖面图 |
+| :---: | :---: |
+| [![KVC-1000 加速卡渲染图](docs/assets/kvc1000_card_render.jpg)](docs/assets/kvc1000_card_render.jpg) | [![KVC-1000 CAD 工程蓝图](docs/assets/kvc1000_cad_blueprint.jpg)](docs/assets/kvc1000_cad_blueprint.jpg) |
+
+**可下载与交互式 CAD 工程文件**（由 [`cad/generate_cad.py`](cad/generate_cad.py) 确定性参数化生成）：
+- **3D 封装模型（STL）** — [`cad/kvc1000_dual_chiplet_3d.stl`](cad/kvc1000_dual_chiplet_3d.stl) *（GitHub 原生支持网页端 3D 交互旋转预览 · 45×45 mm FCBGA 基板、BGA 焊球阵列、N4 主 Die、N6 IO Chiplet、UCIe 2.0 硅桥、金属加强框与 24 颗 MLCC 电容）*
+- **2D 机械封装与硅片 Floorplan（AutoCAD DXF R12）** — [`cad/kvc1000_package_floorplan.dxf`](cad/kvc1000_package_floorplan.dxf) *（毫米单位、分图层宏块 + Section A-A 堆叠剖面）*
+- **矢量工程蓝图（SVG）** — [`cad/kvc1000_cad_blueprint.svg`](cad/kvc1000_cad_blueprint.svg) · **高清蓝图（JPG）** — [`docs/assets/kvc1000_cad_blueprint.jpg`](docs/assets/kvc1000_cad_blueprint.jpg)
 
 ---
 

@@ -8,7 +8,26 @@
 > [Multi-Attention & L2 NDP Spec](docs/03-multi-attention-memory-spec.md) ·
 > [Online Quant/Compression Spec](docs/04-quant-compression-microarch.md) ·
 > [ISA / CSR / RAS Spec](docs/05-isa-csr-protocol-ras.md) ·
+> [3D CAD (.stl)](cad/kvc1000_dual_chiplet_3d.stl) ·
+> [2D CAD (.dxf)](cad/kvc1000_package_floorplan.dxf) ·
 > [Changelog](CHANGELOG.md)
+
+---
+
+## Silicon Package Renders & Engineering CAD
+
+<p align="center">
+  <img src="docs/assets/kvc1000_chiplet_render.jpg" alt="KVC-1000 Dual-Chiplet Silicon Package Render (TSMC N4 Main Die + TSMC N6 IO Chiplet + UCIe 2.0 2.5D Si-Bridge)" width="100%" />
+</p>
+
+| Dual-Chiplet Accelerator Card Cutaway (8× DDR5 + 2×400GbE OSFP + PCIe Gen6) | Millimeter-Scale CAD Blueprint & 2.5D Stackup Cross-Section |
+| :---: | :---: |
+| [![KVC-1000 PCIe Gen6 Card Render](docs/assets/kvc1000_card_render.jpg)](docs/assets/kvc1000_card_render.jpg) | [![KVC-1000 CAD Blueprint](docs/assets/kvc1000_cad_blueprint.jpg)](docs/assets/kvc1000_cad_blueprint.jpg) |
+
+**Downloadable & Interactive CAD Artifacts** (generated deterministically by [`cad/generate_cad.py`](cad/generate_cad.py)):
+- **Interactive 3D Package Mesh (STL)** — [`cad/kvc1000_dual_chiplet_3d.stl`](cad/kvc1000_dual_chiplet_3d.stl) *(GitHub native 3D preview · 45×45 mm FCBGA substrate, BGA array, N4 Main Die, N6 IO Chiplet, 2.5D UCIe Si-Bridge, stiffener ring, 24× MLCCs)*
+- **2D Mechanical & Die Floorplan CAD (AutoCAD DXF R12)** — [`cad/kvc1000_package_floorplan.dxf`](cad/kvc1000_package_floorplan.dxf) *(millimeter units, layered macros + Section A-A stackup)*
+- **Scalable Vector Blueprint (SVG)** — [`cad/kvc1000_cad_blueprint.svg`](cad/kvc1000_cad_blueprint.svg) · **High-DPI Blueprint (JPG)** — [`docs/assets/kvc1000_cad_blueprint.jpg`](docs/assets/kvc1000_cad_blueprint.jpg)
 
 ---
 
@@ -56,7 +75,8 @@ Every quantitative claim, RTL block, synthesis metric, and inference-framework i
 
 ```text
 .
-├── docs/          # Review-grade architecture specs (01 overview .. 05 ISA/CSR/RAS)
+├── cad/           # Parametric millimeter CAD generator + DXF (R12), interactive 3D STL & vector SVG
+├── docs/          # Review-grade architecture specs (01..05) & studio/CAD renders under docs/assets/
 ├── sim/           # Bit-exact golden models, multi-tier simulator, TSMC N4+N6 PPA/TCO model & tests
 ├── rtl/           # Synthesizable IEEE 1800-2017 SystemVerilog RTL (9 modules, Verilator -Wall & Yosys clean)
 ├── verif/         # Cycle-accurate DDR5+ECC/RDMA/NVMe-oF VIPs, 8-suite Verilator TB & live co-sim server
